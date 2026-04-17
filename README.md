@@ -1,1 +1,3 @@
-# Smart-learning-app
+<img width="13240" height="88" alt="image" src="https://github.com/user-attachments/assets/43ace720-0cf8-443d-a52d-4066b5a9d074" /># Smart-learning-app
+The project is a web-based Educational Management System developed using React, TypeScript, Supabase, and Tailwind CSS. It provides a unified digital environment for administrators, teachers, and students, facilitating efficient curriculum management, video-based learning, and AI-driven quiz generation. The platform integrates Supabase for secure authentication, real-time database synchronization, and serverless edge functions, ensuring seamless interaction between frontend and backend. Teachers can upload educational content, students can access video lessons and quizzes, while administrators manage overall operations. The system’s modular architecture ensures scalability, responsiveness, and security, making it a practical and adaptive solution for modern online education.
+
